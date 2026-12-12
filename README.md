@@ -42,7 +42,8 @@ int main()
 
     return 0;
 }
-# Output:Integer literal = 10
+# Output:
+Integer literal = 10
 Float literal = 3.140000
 Character literal = A
 String literal = Hello C
@@ -93,7 +94,8 @@ int main()
 
     return 0;
 }
-# Output:Value of PI = 3.141590
+# Output:
+Value of PI = 3.141590
 Value of DAYS = 7
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -133,7 +135,8 @@ int main()
 
     return 0;
 }
-# Output:Integer value = 10
+# Output:
+Integer value = 10
 Float value = 12.500000
 Double value = 25.678900
 Character value = A
@@ -202,7 +205,8 @@ int main()
 
     return 0;
 }
-# Output:Enter two integers: 10 2
+# Output:
+Enter two integers: 10 2
 
 Arithmetic Operations
 Addition = 12
