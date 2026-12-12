@@ -44,16 +44,8 @@ int main()
     return 0;
 }
 # Output:
-Integer literal = 10
-Float literal = 3.140000
-Character literal = A
-String literal = Hello C
+<img width="844" height="669" alt="image" src="https://github.com/user-attachments/assets/069e91da-46fd-437a-a2dd-c5fbf9ed2b86" />
 
-Sizes of literals:
-Integer = 4 bytes
-Float = 4 bytes
-Character = 4 bytes
-String = 8 bytes
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -97,8 +89,8 @@ int main()
     return 0;
 }
 # Output:
-Value of PI = 3.141590
-Value of DAYS = 7
+<img width="778" height="663" alt="image" src="https://github.com/user-attachments/assets/1cb0f5f7-a14f-47c4-ae66-0de4499c7264" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -139,10 +131,8 @@ int main()
     return 0;
 }
 # Output:
-Integer value = 10
-Float value = 12.500000
-Double value = 25.678900
-Character value = A
+<img width="823" height="656" alt="image" src="https://github.com/user-attachments/assets/e27dce23-6ebf-4288-b3ff-a40cc96a8044" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -210,23 +200,8 @@ int main()
     return 0;
 }
 # Output:
-Enter two integers: 10 2
+<img width="815" height="631" alt="image" src="https://github.com/user-attachments/assets/f061e5ae-4da4-4946-9947-5568ce60fee1" />
 
-Arithmetic Operations
-Addition = 12
-Subtraction = 8
-Multiplication = 20
-Division = 5
-Remainder = 0
-
-Bitwise Operations
-AND = 2
-OR = 10
-XOR = 8
-Left Shift = 40
-Right Shift = 2
-NOT of a = -11
-NOT of b = -3
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -297,14 +272,14 @@ int main()
     return 0;
 }
 # Output:
-Enter a character: a
-Vowel
-Enter a character: B
-Consonant
-Enter a character: 5
-Digit
-Enter a character: @
-Special Symbol
+<img width="838" height="630" alt="image" src="https://github.com/user-attachments/assets/a6657a6e-5f6a-4fdd-a945-0cd3356ba44f" />
+<img width="833" height="645" alt="image" src="https://github.com/user-attachments/assets/e92fdfbc-83c8-403d-8e8f-6be1cad27773" />
+<img width="792" height="617" alt="image" src="https://github.com/user-attachments/assets/5213983f-9437-4348-bd22-45fdfa86555c" />
+<img width="779" height="615" alt="image" src="https://github.com/user-attachments/assets/41159c53-738b-4ddc-8d37-f31458ca15c7" />
+
+
+
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
