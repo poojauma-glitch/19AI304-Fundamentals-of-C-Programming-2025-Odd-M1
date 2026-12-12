@@ -25,7 +25,8 @@ To build a C program that prints integer, float,character, and string literals o
    
 ### Step 4: 
    Stop
-# Program:#include <stdio.h>
+# Program:
+#include <stdio.h>
 
 int main()
 {
@@ -82,7 +83,8 @@ Thus, the program was implemented and executed successfully, and the required ou
   Use `printf()` to display the values of `PI` and `DAYS`.     
 ### Step 6:  
   Stop
-# Program:#include <stdio.h>
+# Program:
+#include <stdio.h>
 #define PI 3.14159
 
 int main()
@@ -119,7 +121,8 @@ Thus, the program was implemented and executed successfully, and the required ou
    Display their values using printf().
 ### Step 5:    
    Stop
-# Program:#include <stdio.h>
+# Program:
+#include <stdio.h>
 
 int main()
 {
@@ -178,7 +181,8 @@ Thus, the program was implemented and executed successfully, and the required ou
   Display the results of all operations using printf().
 ### Step 8:   
   Stop
-# Program:#include <stdio.h>
+# Program:
+#include <stdio.h>
 
 int main()
 {
@@ -266,7 +270,8 @@ Thus, the program was implemented and executed successfully, and the required ou
    Print "Special Symbol".
 ### Step 8:   
   Stop
-# Program:#include <stdio.h>
+# Program:
+#include <stdio.h>
 
 int main()
 {
